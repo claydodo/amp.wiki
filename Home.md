@@ -10,3 +10,4 @@ The first thing to be re-designed and implemented is `amp.State` and its compani
 * Setters for derived property, that is, two-way modification of derived property.
 * ES6 compatible. Based on ES6 Class if possible.
 
+If possible, provide a wrapper class which wraps a State object into a Vuex compatible stuff. 
